@@ -1,0 +1,7 @@
+streamlit
+pandas
+altair
+streamlit-autorefresh
+opencv-python
+torch
+numpy
